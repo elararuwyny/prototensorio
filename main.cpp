@@ -27,16 +27,37 @@ void square_value() {
     (void)square;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
 extern "C" int hidden_maple();
-extern "C" void cedar_willow();
-extern "C" void mellow_marble();
+extern "C" void bright_lantern();
+extern "C" void brisk_maple();
 
 int main() {
     sum_pair();
     binomial_small();
     triangular_number();
     square_value();
-    cedar_willow();
-    mellow_marble();
+    least_multiple();
+    factorial_sum();
+    bright_lantern();
+    brisk_maple();
     return hidden_maple();
 }
