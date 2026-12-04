@@ -46,9 +46,25 @@ void factorial_sum() {
     (void)acc;
 }
 
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
 extern "C" int hidden_maple();
-extern "C" void bright_lantern();
-extern "C" void brisk_maple();
+extern "C" void still_quartz();
+extern "C" void misty_thicket();
 
 int main() {
     sum_pair();
@@ -57,7 +73,9 @@ int main() {
     square_value();
     least_multiple();
     factorial_sum();
-    bright_lantern();
-    brisk_maple();
+    gcd_triple();
+    balanced_sum();
+    still_quartz();
+    misty_thicket();
     return hidden_maple();
 }
